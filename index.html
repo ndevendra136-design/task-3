@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Mini Web Pages</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .pages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .page-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .page-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .page-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .page-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .page-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .page-button {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .page-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+            
+            .pages-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Three Mini Web Pages</h1>
+            <p>Explore modern web development with HTML, CSS, and JavaScript</p>
+        </div>
+
+        <div class="pages-grid">
+            <div class="page-card" onclick="window.location.href='responsive.html'">
+                <div class="page-icon">📱</div>
+                <h3>Responsive Website Layout</h3>
+                <p>Experience adaptive design with CSS media queries that looks perfect on every device from mobile to desktop.</p>
+                <a href="responsive.html" class="page-button">View Responsive Layout</a>
+            </div>
+
+            <div class="page-card" onclick="window.location.href='quiz.html'">
+                <div class="page-icon">🧠</div>
+                <h3>Interactive Quiz</h3>
+                <p>Test your knowledge with an engaging quiz featuring dynamic scoring, progress tracking, and instant feedback.</p>
+                <a href="quiz.html" class="page-button">Take the Quiz</a>
+            </div>
+
+            <div class="page-card" onclick="window.location.href='jokes.html'">
+                <div class="page-icon">😄</div>
+                <h3>Joke Generator</h3>
+                <p>Discover random jokes powered by external APIs with smooth loading animations and favorites system.</p>
+                <a href="jokes.html" class="page-button">Generate Jokes</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
